@@ -39,7 +39,7 @@ const translations: Record<Language, Record<string, string>> = {
     'dates.pending': 'Pendiente',
     'dates.closingDate': '30 DE JUNIO DE 2026',
     'dates.verdictDate': 'OCTUBRE DE 2026',
-    'dates.ceremonyDate': 'COMIENZOS DE 2027',
+    'dates.ceremonyDate': 'NOVIEMBRE DE 2026',
 
     // Anuncio del ganador
     'award.winnerAnnouncement.title': 'Ganador del Premio Ángeles Terrazo de Novela 2026',
@@ -349,7 +349,7 @@ en el panorama narrativo en castellano y gallego.</p>`,
     'dates.pending': 'Pendente',
     'dates.closingDate': '30 DE XUÑO DE 2026',
     'dates.verdictDate': 'OUTUBRO DE 2026',
-    'dates.ceremonyDate': 'COMEZOS DE 2027',
+    'dates.ceremonyDate': 'NOVEMBRO DE 2026',
 
     // Anuncio do gañador
     'award.winnerAnnouncement.title': 'Gañador do Premio Ángeles Terrazo de Novela 2026',
