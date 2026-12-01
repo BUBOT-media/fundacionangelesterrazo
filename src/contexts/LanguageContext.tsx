@@ -47,6 +47,33 @@ const translations: Record<Language, Record<string, string>> = {
     'award.winnerAnnouncement.button': 'Leer nota de prensa',
     
     
+    // Noticia: Pedro Feijoo
+    'news.feijoo2026.title': 'La Fundación Ángeles Terrazo organiza un encuentro literario con Pedro Feijoo para presentar su nueva novela, La buena muerte',
+    'news.feijoo2026.excerpt': 'El escritor vigués conversará con Ángeles Terrazo y Elena Filgueira el próximo 17 de diciembre, a las 18:00 horas, en la biblioteca del Real Club Náutico de Vigo. La entrada será libre hasta completar aforo.',
+    'news.feijoo2026.content': `
+<p><strong><em>El escritor vigués conversará con Ángeles Terrazo y Elena Filgueira el próximo 17 de diciembre, a las 18:00 horas, en la biblioteca del Real Club Náutico de Vigo. La entrada será libre hasta completar aforo.</em></strong></p>
+<p><strong>Vigo, 30 de noviembre de 2026.</strong> La Fundación Ángeles Terrazo celebrará el próximo jueves 17 de diciembre un encuentro literario con el escritor vigués Pedro Feijoo, que presentará su última novela, <em>La buena muerte</em>, publicada por Ediciones B. El acto tendrá lugar a las 18:00 horas en la biblioteca del Real Club Náutico de Vigo y contará con la participación de Ángeles Terrazo, presidenta de la Fundación Ángeles Terrazo, y Elena Filgueira, divulgadora literaria y propietaria de la librería Vigo de Papel, que acompañarán al autor en una conversación sobre la obra y sus claves literarias.</p>
+<p>En <em>La buena muerte</em>, Pedro Feijoo vuelve a adentrarse en el misterio y el suspense a través de una historia ambientada en la Ribeira Sacra. La novela parte de dos muertes aparentemente accidentales que llevan al inspector Mateo Romano a regresar a un territorio marcado por los secretos familiares, las heridas del pasado y antiguas leyendas vinculadas a las mujeres conocidas como las acabadoras del Sil.</p>
+<p>El encuentro ofrecerá a los asistentes la oportunidad de conocer de primera mano el proceso creativo de la novela, las fuentes de inspiración del escritor y el trabajo de documentación que hay detrás de una historia estrechamente ligada a la identidad y la memoria de Galicia.</p>
+<p>Con esta iniciativa, la Fundación Ángeles Terrazo continúa desarrollando su programación de actividades destinadas a promover la literatura, la lectura y el encuentro entre escritores y lectores.</p>
+<figure style="margin:2rem auto;max-width:550px"><img src="/cartel-presentacion-la-buena-muerte.webp" alt="Cartel de la presentación de La buena muerte, 17 de diciembre a las 18:00 horas" width="1080" height="1350" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px"></figure>
+<h2>Datos del encuentro</h2>
+<ul style="list-style:disc;padding-left:1.5rem;margin-bottom:1rem;text-align:left">
+<li><strong>Acto:</strong> Presentación de <em>La buena muerte</em>, de Pedro Feijoo.</li>
+<li><strong>Fecha:</strong> Jueves, 17 de diciembre de 2026.</li>
+<li><strong>Hora:</strong> 18:00 horas.</li>
+<li><strong>Lugar:</strong> Biblioteca del Real Club Náutico de Vigo.</li>
+<li><strong>Participantes:</strong> Pedro Feijoo, Ángeles Terrazo y Elena Filgueira.</li>
+<li><strong>Entrada:</strong> Libre hasta completar aforo.</li>
+<li><strong>Organiza:</strong> Fundación Ángeles Terrazo y Real Club Náutico de Vigo.</li>
+</ul>
+<h2>Contacto</h2>
+<p>Laura Guizán<br><a href="mailto:info@fundacionangelesterrazo.gal">info@fundacionangelesterrazo.gal</a><br><a href="tel:+34617346464">617 34 64 64</a></p>
+<h2>Sobre la fundación</h2>
+<p>La Fundación Ángeles Terrazo fue creada en Vigo con el objetivo de promover la literatura, la escritura y la lectura, impulsando la creación artística y la difusión cultural. Reconocida oficialmente como fundación de interés cultural por la Xunta de Galicia en 2025, desarrolla su labor apoyando a autores y autoras y fomentando iniciativas que refuerzan el tejido cultural gallego y su proyección nacional e internacional.</p>
+<p>Más información: <a href="https://www.fundacionangelesterrazo.gal/">https://www.fundacionangelesterrazo.gal/</a></p>
+`,
+
     // Noticia: Ganador Premio Ángeles Terrazo 2026
     'news.ganador2026.title': 'La Fundación Ángeles Terrazo anuncia la novela ganadora de la primera edición de su premio literario, dotado con 20.000 euros',
 
@@ -357,6 +384,33 @@ en el panorama narrativo en castellano y gallego.</p>`,
     'award.winnerAnnouncement.button': 'Ler nota de prensa',
 
     
+    // Noticia: Pedro Feijoo
+    'news.feijoo2026.title': 'A Fundación Ángeles Terrazo organiza un encontro literario con Pedro Feijoo para presentar a súa nova novela, La buena muerte',
+    'news.feijoo2026.excerpt': 'O escritor vigués conversará con Ángeles Terrazo e Elena Filgueira o próximo 17 de decembro, ás 18:00 horas, na biblioteca do Real Club Náutico de Vigo. A entrada será libre ata completar a capacidade do recinto.',
+    'news.feijoo2026.content': `
+<p><strong><em>O escritor vigués conversará con Ángeles Terrazo e Elena Filgueira o próximo 17 de decembro, ás 18:00 horas, na biblioteca do Real Club Náutico de Vigo. A entrada será libre ata completar a capacidade do recinto.</em></strong></p>
+<p><strong>Vigo, 30 de novembro de 2026.</strong> A Fundación Ángeles Terrazo celebrará o próximo xoves 17 de decembro un encontro literario co escritor vigués Pedro Feijoo, que presentará a súa última novela, <em>La buena muerte</em>, publicada por Ediciones B. O acto terá lugar ás 18:00 horas na biblioteca do Real Club Náutico de Vigo e contará coa participación de Ángeles Terrazo, presidenta da Fundación Ángeles Terrazo, e Elena Filgueira, divulgadora literaria e propietaria da libraría Vigo de Papel, que acompañarán o autor nunha conversa sobre a obra e as súas claves literarias.</p>
+<p>En <em>La buena muerte</em>, Pedro Feijoo volve adentrarse no misterio e no suspense a través dunha historia ambientada na Ribeira Sacra. A novela parte de dúas mortes aparentemente accidentais que levan o inspector Mateo Romano a regresar a un territorio marcado polos segredos familiares, as feridas do pasado e antigas lendas vinculadas ás mulleres coñecidas como as acabadoras do Sil.</p>
+<p>O encontro ofrecerá ás persoas asistentes a oportunidade de coñecer de primeira man o proceso creativo da novela, as fontes de inspiración do escritor e o traballo de documentación que hai detrás dunha historia estreitamente ligada á identidade e á memoria de Galicia.</p>
+<p>Con esta iniciativa, a Fundación Ángeles Terrazo continúa desenvolvendo a súa programación de actividades destinadas a promover a literatura, a lectura e o encontro entre escritores e lectores.</p>
+<figure style="margin:2rem auto;max-width:550px"><img src="/cartel-presentacion-la-buena-muerte.webp" alt="Cartel da presentación de La buena muerte, 17 de decembro ás 18:00 horas" width="1080" height="1350" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px"></figure>
+<h2>Datos do encontro</h2>
+<ul style="list-style:disc;padding-left:1.5rem;margin-bottom:1rem;text-align:left">
+<li><strong>Acto:</strong> Presentación de <em>La buena muerte</em>, de Pedro Feijoo.</li>
+<li><strong>Data:</strong> Xoves, 17 de decembro de 2026.</li>
+<li><strong>Hora:</strong> 18:00 horas.</li>
+<li><strong>Lugar:</strong> Biblioteca do Real Club Náutico de Vigo.</li>
+<li><strong>Participantes:</strong> Pedro Feijoo, Ángeles Terrazo e Elena Filgueira.</li>
+<li><strong>Entrada:</strong> Libre ata completar a capacidade do recinto.</li>
+<li><strong>Organiza:</strong> Fundación Ángeles Terrazo e Real Club Náutico de Vigo.</li>
+</ul>
+<h2>Contacto</h2>
+<p>Laura Guizán<br><a href="mailto:info@fundacionangelesterrazo.gal">info@fundacionangelesterrazo.gal</a><br><a href="tel:+34617346464">617 34 64 64</a></p>
+<h2>Sobre a fundación</h2>
+<p>A Fundación Ángeles Terrazo foi creada en Vigo co obxectivo de promover a literatura, a escritura e a lectura, impulsando a creación artística e a difusión cultural. Recoñecida oficialmente como fundación de interese cultural pola Xunta de Galicia en 2025, desenvolve o seu labor apoiando autores e autoras e fomentando iniciativas que reforzan o tecido cultural galego e a súa proxección nacional e internacional.</p>
+<p>Máis información: <a href="https://www.fundacionangelesterrazo.gal/">https://www.fundacionangelesterrazo.gal/</a></p>
+`,
+
     // Noticia: Gañador Premio Ángeles Terrazo 2026
     'news.ganador2026.title': 'A Fundación Ángeles Terrazo anuncia a novela gañadora da primeira edición do seu premio literario, dotado con 20.000 euros',
 
@@ -656,3 +710,4 @@ export function useLanguage() {
   }
   return context;
 }
+
