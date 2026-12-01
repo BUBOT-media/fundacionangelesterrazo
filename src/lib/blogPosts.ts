@@ -4,6 +4,19 @@ import { BlogPost } from '@/types';
 // Los campos title, excerpt y content usan claves de traducción que se resuelven con t() en el componente
 export const blogPosts: BlogPost[] = [
   {
+    id: '5',
+    title: 'news.feijoo2026.title',
+    slug: 'presentacion-la-buena-muerte-pedro-feijoo',
+    excerpt: 'news.feijoo2026.excerpt',
+    content: 'news.feijoo2026.content',
+    author: 'Fundación Ángeles Terrazo',
+    publishedAt: new Date('2026-11-30'),
+    updatedAt: new Date('2026-11-30'),
+    featured: true,
+    highlightLevel: 'super',
+    imageUrl: '/pedro-feijoo-la-buena-muerte.webp',
+  },
+  {
     id: '4',
     title: 'news.ganador2026.title',
     slug: 'alfredo-conde-cid-ganador-premio-angeles-terrazo-2026',
@@ -13,7 +26,7 @@ export const blogPosts: BlogPost[] = [
     publishedAt: new Date('2026-10-29'),
     updatedAt: new Date('2026-10-29'),
     featured: true,
-    highlightLevel: 'super',
+    highlightLevel: 'featured',
     imageUrl: '/alfredo-conde.jpg',
   },
   {
