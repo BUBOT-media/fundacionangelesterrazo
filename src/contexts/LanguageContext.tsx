@@ -65,13 +65,7 @@ const translations: Record<Language, Record<string, string>> = {
 <li><strong>Lugar:</strong> Biblioteca del Real Club Náutico de Vigo.</li>
 <li><strong>Participantes:</strong> Pedro Feijoo, Ángeles Terrazo y Elena Filgueira.</li>
 <li><strong>Entrada:</strong> Libre hasta completar aforo.</li>
-<li><strong>Organiza:</strong> Fundación Ángeles Terrazo y Real Club Náutico de Vigo.</li>
 </ul>
-<h2>Contacto</h2>
-<p>Laura Guizán<br><a href="mailto:info@fundacionangelesterrazo.gal">info@fundacionangelesterrazo.gal</a><br><a href="tel:+34617346464">617 34 64 64</a></p>
-<h2>Sobre la fundación</h2>
-<p>La Fundación Ángeles Terrazo fue creada en Vigo con el objetivo de promover la literatura, la escritura y la lectura, impulsando la creación artística y la difusión cultural. Reconocida oficialmente como fundación de interés cultural por la Xunta de Galicia en 2025, desarrolla su labor apoyando a autores y autoras y fomentando iniciativas que refuerzan el tejido cultural gallego y su proyección nacional e internacional.</p>
-<p>Más información: <a href="https://www.fundacionangelesterrazo.gal/">https://www.fundacionangelesterrazo.gal/</a></p>
 `,
 
     // Noticia: Ganador Premio Ángeles Terrazo 2026
@@ -402,13 +396,7 @@ en el panorama narrativo en castellano y gallego.</p>`,
 <li><strong>Lugar:</strong> Biblioteca do Real Club Náutico de Vigo.</li>
 <li><strong>Participantes:</strong> Pedro Feijoo, Ángeles Terrazo e Elena Filgueira.</li>
 <li><strong>Entrada:</strong> Libre ata completar a capacidade do recinto.</li>
-<li><strong>Organiza:</strong> Fundación Ángeles Terrazo e Real Club Náutico de Vigo.</li>
 </ul>
-<h2>Contacto</h2>
-<p>Laura Guizán<br><a href="mailto:info@fundacionangelesterrazo.gal">info@fundacionangelesterrazo.gal</a><br><a href="tel:+34617346464">617 34 64 64</a></p>
-<h2>Sobre a fundación</h2>
-<p>A Fundación Ángeles Terrazo foi creada en Vigo co obxectivo de promover a literatura, a escritura e a lectura, impulsando a creación artística e a difusión cultural. Recoñecida oficialmente como fundación de interese cultural pola Xunta de Galicia en 2025, desenvolve o seu labor apoiando autores e autoras e fomentando iniciativas que reforzan o tecido cultural galego e a súa proxección nacional e internacional.</p>
-<p>Máis información: <a href="https://www.fundacionangelesterrazo.gal/">https://www.fundacionangelesterrazo.gal/</a></p>
 `,
 
     // Noticia: Gañador Premio Ángeles Terrazo 2026
